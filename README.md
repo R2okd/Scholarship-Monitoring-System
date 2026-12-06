@@ -1,4 +1,5 @@
-# Scholarship Requirements and Application Monitoring System
+# Scholarship Requirements and 
+# Application Monitoring System
 
 A C# console application that helps a scholarship office manage applicants, scholars, and their semester requirements. Students can apply and track their status, while moderators approve applications and monitor requirements. All data is saved in text files using file handling, so no database is needed.
 
