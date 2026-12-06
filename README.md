@@ -2,7 +2,9 @@
 
 A C# console application that helps a scholarship office manage applicants, scholars, and their semester requirements. Students can apply and track their status, while moderators approve applications and monitor requirements. All data is saved in text files using file handling, so no database is needed.
 
-Final project for **CPE261** (BSCPE - 2, Section H1) by **John Benedict D. Tangaro**.
+Final project for **CPE261 - H1**.
+
+by **John Benedict D. Tangaro** BSCPE - 2.
 
 Instructor: Engr. Julian N. Semblante
 
